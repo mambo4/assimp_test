@@ -1,0 +1,13 @@
+{
+    "configurations": [
+        {
+            "name": "(MSVC) Launch",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/bin/assimp_test.exe",
+            "cwd": "${fileDirname}",
+            "stopAtEntry": false,
+            "externalConsole": true
+        }
+    ]
+}
